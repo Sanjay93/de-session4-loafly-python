@@ -1,0 +1,48 @@
+2026-07-05 10:09:10,792 INFO __main__ - Starting Loafly order pipeline
+2026-07-05 10:09:10,796 INFO loafly.extract - Extracted 15 orders from C:\Users\sanjayth\codebasics_de\session_4_building_production_ready_python_frameworks\assignment\solutions\raw_orders.csv
+2026-07-05 10:09:10,797 WARNING loafly.transform - Skipping item with missing or bad price: order_id=5004 customer=Kabir item=Chocolate Cake Slice raw_price='' reason=missing price
+2026-07-05 10:09:10,797 WARNING loafly.transform - Skipping item with missing or bad price: order_id=5009 customer=Saanvi item=Blueberry Muffin raw_price='' reason=missing price
+2026-07-05 10:09:10,797 WARNING loafly.transform - Skipping item with missing or bad price: order_id=5013 customer=Saanvi item=Cookie Box raw_price='' reason=missing price
+2026-07-05 10:09:10,797 INFO loafly.transform - Transformed 15 orders; skipped 3 item rows
+2026-07-05 10:09:10,797 INFO loafly.load - Saving order_id=5001 customer=Arjun total=297.00 INR attempt=1 using_key=de***ey
+2026-07-05 10:09:10,797 INFO loafly.load - Saved order_id=5001 response={'order_id': 5001, 'status': 'SAVED', 'total': 297.0}
+2026-07-05 10:09:10,797 INFO loafly.load - Saving order_id=5002 customer=Kabir total=513.00 INR attempt=1 using_key=de***ey
+2026-07-05 10:09:10,798 INFO loafly.load - Saved order_id=5002 response={'order_id': 5002, 'status': 'SAVED', 'total': 513.0}
+2026-07-05 10:09:10,798 INFO loafly.load - Saving order_id=5003 customer=Aarav total=666.00 INR attempt=1 using_key=de***ey
+2026-07-05 10:09:10,798 INFO loafly.load - Saved order_id=5003 response={'order_id': 5003, 'status': 'SAVED', 'total': 666.0}
+2026-07-05 10:09:10,798 INFO loafly.load - Saving order_id=5004 customer=Kabir total=369.00 INR attempt=1 using_key=de***ey
+2026-07-05 10:09:10,798 INFO loafly.load - Saved order_id=5004 response={'order_id': 5004, 'status': 'SAVED', 'total': 369.0}
+2026-07-05 10:09:10,798 INFO loafly.load - Saving order_id=5005 customer=Reyansh total=243.00 INR attempt=1 using_key=de***ey
+2026-07-05 10:09:10,798 WARNING loafly.load - Save failed for order_id=5005 attempt=1/4; retrying in 1 second(s): orders API unavailable for order 5005
+2026-07-05 10:09:11,799 INFO loafly.load - Saving order_id=5005 customer=Reyansh total=243.00 INR attempt=2 using_key=de***ey
+2026-07-05 10:09:11,800 INFO loafly.load - Saved order_id=5005 response={'order_id': 5005, 'status': 'SAVED', 'total': 243.0}
+2026-07-05 10:09:11,800 INFO loafly.load - Saving order_id=5006 customer=Rohan total=1116.00 INR attempt=1 using_key=de***ey
+2026-07-05 10:09:11,800 WARNING loafly.load - Save failed for order_id=5006 attempt=1/4; retrying in 1 second(s): orders API unavailable for order 5006
+2026-07-05 10:09:12,800 INFO loafly.load - Saving order_id=5006 customer=Rohan total=1116.00 INR attempt=2 using_key=de***ey
+2026-07-05 10:09:12,801 INFO loafly.load - Saved order_id=5006 response={'order_id': 5006, 'status': 'SAVED', 'total': 1116.0}
+2026-07-05 10:09:12,801 INFO loafly.load - Saving order_id=5007 customer=Dev total=369.00 INR attempt=1 using_key=de***ey
+2026-07-05 10:09:12,801 INFO loafly.load - Saved order_id=5007 response={'order_id': 5007, 'status': 'SAVED', 'total': 369.0}
+2026-07-05 10:09:12,801 INFO loafly.load - Saving order_id=5008 customer=Ishita total=639.00 INR attempt=1 using_key=de***ey
+2026-07-05 10:09:12,801 INFO loafly.load - Saved order_id=5008 response={'order_id': 5008, 'status': 'SAVED', 'total': 639.0}
+2026-07-05 10:09:12,801 INFO loafly.load - Saving order_id=5009 customer=Saanvi total=396.00 INR attempt=1 using_key=de***ey
+2026-07-05 10:09:12,801 INFO loafly.load - Saved order_id=5009 response={'order_id': 5009, 'status': 'SAVED', 'total': 396.0}
+2026-07-05 10:09:12,802 INFO loafly.load - Saving order_id=5010 customer=Kabir total=1467.00 INR attempt=1 using_key=de***ey
+2026-07-05 10:09:12,802 WARNING loafly.load - Save failed for order_id=5010 attempt=1/4; retrying in 1 second(s): orders API unavailable for order 5010
+2026-07-05 10:09:13,802 INFO loafly.load - Saving order_id=5010 customer=Kabir total=1467.00 INR attempt=2 using_key=de***ey
+2026-07-05 10:09:13,803 INFO loafly.load - Saved order_id=5010 response={'order_id': 5010, 'status': 'SAVED', 'total': 1467.0}
+2026-07-05 10:09:13,803 INFO loafly.load - Saving order_id=5011 customer=Rohan total=189.00 INR attempt=1 using_key=de***ey
+2026-07-05 10:09:13,803 INFO loafly.load - Saved order_id=5011 response={'order_id': 5011, 'status': 'SAVED', 'total': 189.0}
+2026-07-05 10:09:13,803 INFO loafly.load - Saving order_id=5012 customer=Reyansh total=351.00 INR attempt=1 using_key=de***ey
+2026-07-05 10:09:13,803 INFO loafly.load - Saved order_id=5012 response={'order_id': 5012, 'status': 'SAVED', 'total': 351.0}
+2026-07-05 10:09:13,803 INFO loafly.load - Saving order_id=5013 customer=Saanvi total=135.00 INR attempt=1 using_key=de***ey
+2026-07-05 10:09:13,804 WARNING loafly.load - Save failed for order_id=5013 attempt=1/4; retrying in 1 second(s): orders API unavailable for order 5013
+2026-07-05 10:09:14,804 INFO loafly.load - Saving order_id=5013 customer=Saanvi total=135.00 INR attempt=2 using_key=de***ey
+2026-07-05 10:09:14,804 INFO loafly.load - Saved order_id=5013 response={'order_id': 5013, 'status': 'SAVED', 'total': 135.0}
+2026-07-05 10:09:14,805 INFO loafly.load - Saving order_id=5014 customer=Aditya total=603.00 INR attempt=1 using_key=de***ey
+2026-07-05 10:09:14,805 INFO loafly.load - Saved order_id=5014 response={'order_id': 5014, 'status': 'SAVED', 'total': 603.0}
+2026-07-05 10:09:14,805 INFO loafly.load - Saving order_id=5015 customer=Naina total=135.00 INR attempt=1 using_key=de***ey
+2026-07-05 10:09:14,805 WARNING loafly.load - Save failed for order_id=5015 attempt=1/4; retrying in 1 second(s): orders API unavailable for order 5015
+2026-07-05 10:09:15,806 INFO loafly.load - Saving order_id=5015 customer=Naina total=135.00 INR attempt=2 using_key=de***ey
+2026-07-05 10:09:15,806 INFO loafly.load - Saved order_id=5015 response={'order_id': 5015, 'status': 'SAVED', 'total': 135.0}
+2026-07-05 10:09:15,806 INFO loafly.load - Load complete: saved=15 failed=0 total_orders=15
+2026-07-05 10:09:15,806 INFO __main__ - Finished Loafly order pipeline: {'saved': 15, 'failed': 0, 'total_orders': 15}
